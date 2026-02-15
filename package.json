@@ -1,0 +1,24 @@
+{
+  "name": "spotify-liked-backup",
+  "version": "1.0.0",
+  "description": "Ultra-minimal CLI tool to backup Spotify liked songs to a playlist",
+  "main": "backup.js",
+  "scripts": {
+    "start": "node backup.js",
+    "backup": "node backup.js"
+  },
+  "keywords": [
+    "spotify",
+    "backup",
+    "liked-songs",
+    "playlist"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "open": "^8.4.2"
+  }
+}
